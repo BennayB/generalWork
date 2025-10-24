@@ -1,3 +1,3 @@
 # generalWork
 
-Okay, anyone with experience using prosody with Converse.js as it's client; the web version, from an nginx server (Debian 12, bare metal), please help.. LoL!! So close yet so far away I am...   
+Okay, anyone with experience using prosody with Converse.js as it's client; the web version, from an nginx server (Debian 12, bare metal), please help.. So close yet so far away I am... my page, my purpose. I'm not a software developer, I just want to create a personal web page I can image and have for life. One where I can personally invite people to see my profile page and where my friends and family can goto a "lobby" (muc as it's called on Prosody) anonymously and talk freely while I have a private space where people can talk to me privately, securely chat and send files from wherever they maybe.
