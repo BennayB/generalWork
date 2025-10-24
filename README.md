@@ -1,5 +1,3 @@
 # generalWork
 
-Hey, I'm just trying my hat at this point.. I'd love to see if I can make it!
-
-Seeing if I make what's in front of my face of course.. 
+Okay, anyone with experience using prosody with Converse.js as it's client; the web version, from an nginx server (Debian 12, bare metal), please help.. LoL!! So close yet so far away I am...   
